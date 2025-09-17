@@ -1,0 +1,8 @@
+<h2>New Person</h2>
+{% block body %}
+    <form method="POST">{% csrf_token %}
+            {{ person_form.as_p }}
+            <input type="submit">
+        </form>
+{% endblock %}
+

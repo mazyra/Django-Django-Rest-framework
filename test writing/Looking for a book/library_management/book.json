@@ -1,0 +1,68 @@
+[
+    {
+        "model" : "library_management.Book" ,
+        "pk" : 1 ,
+        "fields" : {
+            "title" : "the shazde kocholo" , 
+            "genre" : "fantazy"
+        }
+
+        
+    },
+    {
+        "model" : "library_management.Book" , 
+        "pk" : 2 ,
+        "fields" : {
+            "title" : "sarab" , 
+            "genre" : "raz alod"
+        }
+    },
+    {
+        "model" : "library_management.Book" , 
+        "pk" : 3 ,
+        "fields" : {
+            "title" : "the god" , 
+            "genre" : "elmy"
+        }
+    },
+    {
+        "model" : "library_management.Book" , 
+        "pk" : 4 ,
+        "fields" : {
+            "title" : "in the home of the room" , 
+            "genre" : "elmy"
+        }
+    },
+    {
+        "model": "library_management.Book",
+        "pk": 5,
+        "fields": {
+            "title": "All Together Dead",
+            "genre": "vampire"
+        }
+    },
+    {
+        "model": "library_management.Book",
+        "pk": 6,
+        "fields": {
+            "title": "The Wind in the Willows",
+            "genre": "classic"
+        }
+    },
+    {
+        "model": "library_management.Book",
+        "pk": 7,
+        "fields": {
+            "title": "tHe book of life",
+            "genre": "fantasy"
+        }
+    },
+    {
+        "model": "library_management.Book",
+        "pk": 8,
+        "fields": {
+            "title": "there is nothing here",
+            "genre": "mystery"
+        }
+    }
+]
